@@ -1,0 +1,20 @@
+{
+  "name": "mongomock",
+  "package": "mongomock",
+  "version": "1.0.0",
+  "title": "مكتبة mongomock — محاكاة مونجو للغة APL",
+  "description": "محاكاة مونجو. كلمات عربية للغة APL تلف حزمة mongomock.",
+  "entry": "mongomock_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mongomock"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mongomock"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mongomock"
+}
